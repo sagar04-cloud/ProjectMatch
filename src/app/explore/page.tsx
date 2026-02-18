@@ -7,6 +7,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { Button } from "@/components/ui/Button";
 import { Check, X, RotateCcw, Heart, Share2, MessageCircle } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function ExplorePage() {
     const [projects, setProjects] = useState<Project[]>(mockProjects);
@@ -39,8 +40,15 @@ export default function ExplorePage() {
         <div className="min-h-screen bg-zinc-950 flex flex-col items-center overflow-hidden">
             {/* Header */}
             <header className="w-full flex justify-between items-center p-6 px-8 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800 z-50 sticky top-0">
-                <Link href="/" className="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-                    ProjectMatch
+                <Link href="/" className="flex items-center gap-2">
+                    <Image
+                        src="/logo.jpeg"
+                        alt="Ideas Meet Investments Logo"
+                        width={150}
+                        height={50}
+                        className="w-auto h-10 object-contain"
+                        priority
+                    />
                 </Link>
                 <div className="flex gap-4">
                     <Button variant="ghost" size="icon" className="text-zinc-400 hover:text-white">

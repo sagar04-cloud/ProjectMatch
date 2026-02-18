@@ -5,8 +5,11 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "ProjectMatch - Swipe Right on Innovation",
-  description: "Tinder for Student Projects and Investors",
+  title: "Ideas Meet Investments - Where Innovation Meets Capital",
+  description: "Connect with student innovators and investors. The platform where ideas meet investments.",
+  icons: {
+    icon: '/logo.jpeg',
+  },
 };
 
 export default function RootLayout({

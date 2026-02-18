@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { ArrowRight, Code, Cpu, Globe, Rocket, Zap } from "lucide-react";
 
@@ -12,9 +13,16 @@ export default function Home() {
       </div>
 
       <nav className="absolute top-0 w-full p-6 flex justify-between items-center z-50">
-        <div className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-          ProjectMatch
-        </div>
+        <Link href="/" className="flex items-center gap-2">
+          <Image
+            src="/logo.jpeg"
+            alt="Ideas Meet Investments Logo"
+            width={180}
+            height={60}
+            className="w-auto h-12 object-contain"
+            priority
+          />
+        </Link>
         <div className="space-x-4">
           <Link href="/login" className="text-sm text-zinc-400 hover:text-white transition-colors">Log In</Link>
           <Button variant="outline" size="sm" className="border-zinc-800 text-zinc-300 hover:text-white hover:bg-zinc-800">Sign Up</Button>
@@ -72,7 +80,7 @@ export default function Home() {
       </main>
 
       <footer className="absolute bottom-6 text-center text-zinc-600 text-sm">
-        © 2024 ProjectMatch. Built for Builders.
+        © 2024 Ideas Meet Investments. Built for Visionaries.
       </footer>
     </div>
   );

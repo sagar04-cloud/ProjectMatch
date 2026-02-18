@@ -1,4 +1,4 @@
-# ProjectMatch - The Tinder for Student Innovation
+# Ideas Meet Investments - The Tinder for Student Innovation
 
 A premium, swipe-based platform connecting student innovators with mentors, investors, and collaborators.
 
