@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/Badge";
 
 const mockMatches = [
     { id: 1, name: "Dr. Angela Yu", role: "Angel Investor", image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1974&auto=format&fit=crop", lastMsg: "Loved your AI recycling concept!" },
-    { id: 2, name: "TechStars Inc.", role: "Incubator", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop", lastMsg: "When are you available for a pitch?" },
+    { id: 2, name: " sagar ars Inc.", role: "Incubator", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop", lastMsg: "When are you available for a pitch?" },
     { id: 3, name: "Prof. David Malan", role: "Faculty Mentor", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop", lastMsg: "I can help you with the algorithm part." },
 ];
 
